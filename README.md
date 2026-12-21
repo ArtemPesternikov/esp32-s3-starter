@@ -14,7 +14,8 @@ My first steps into Embedded & Hardware development on the ESP32-S3 microcontrol
 • Language & Framework: C, ESP-IDF, FreeRTOS
 • Tools: PlatformIO, KiCad
 
-<LED.mp4>
+<video src="https://github.com" controls width="360"></video>
+
 
   
 ![KiCad Schematic](schematic.png)
