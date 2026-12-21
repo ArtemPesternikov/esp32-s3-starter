@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/aebba908-e08a-4ee0-a262-b44fb858b2cd
+
+
+
 # esp32-s3-starter
 
 My first steps into Embedded & Hardware development on the ESP32-S3 microcontroller using C, ESP-IDF, and PlatformIO.
@@ -14,7 +20,11 @@ My first steps into Embedded & Hardware development on the ESP32-S3 microcontrol
 • Language & Framework: C, ESP-IDF, FreeRTOS
 • Tools: PlatformIO, KiCad
 
-<video src="https://github.com" controls width="360"></video>
+
+
+https://github.com/user-attachments/assets/928f65f8-f99e-4b35-8a66-21a3c2e4ce0a
+
+
 
 
   
