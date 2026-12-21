@@ -8,9 +8,9 @@ My first steps into Embedded & Hardware development on the ESP32-S3 microcontrol
 • Sine-Wave PWM LED (main.c): Implemented a smooth LED "breathing" effect using hardware LEDC PWM modulated by a mathematical sine wave (sinf).
 • KiCad Schematic: Designed the initial circuit diagram (YD-ESP32-S3 + current-limiting resistors + LED).
 
-Tech Stack
+## Tech Stack
 
 • MCU: ESP32-S3
 • Language & Framework: C, ESP-IDF, FreeRTOS
 • Tools: PlatformIO, KiCad
-https://github.com/ArtemPesternikov/esp32-s3-starter/blob/main/schematic.png
+![KiCad Schematic](schematic.png)
