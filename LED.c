@@ -3,7 +3,7 @@
 #include "freertos/task.h"
 #include "driver/ledc.h"
 
-#define LED_PIN 5  // GPIO pin connected to the LED
+#define LED_PIN 4  // GPIO pin connected to the LED
 
 void app_main(void)
 {
