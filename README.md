@@ -13,4 +13,4 @@ Tech Stack
 • MCU: ESP32-S3
 • Language & Framework: C, ESP-IDF, FreeRTOS
 • Tools: PlatformIO, KiCad
-<img width="1917" height="1007" alt="image" src="https://github.com/user-attachments/assets/1f499d18-7dce-45dc-9108-3b4bde630023" />
+https://github.com/ArtemPesternikov/esp32-s3-starter/blob/main/schematic.png
