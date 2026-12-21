@@ -1,9 +1,3 @@
-
-
-https://github.com/user-attachments/assets/aebba908-e08a-4ee0-a262-b44fb858b2cd
-
-
-
 # esp32-s3-starter
 
 My first steps into Embedded & Hardware development on the ESP32-S3 microcontroller using C, ESP-IDF, and PlatformIO.
