@@ -1,4 +1,4 @@
-# ESP2-S3-starter
+# ESP32-S3-starter
 
 My first steps into Embedded & Hardware development on the ESP32-S3 microcontroller using C, ESP-IDF, and PlatformIO.
 
