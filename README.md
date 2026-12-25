@@ -1,3 +1,4 @@
+
 # ESP32-S3-starter ---LED---
 
 My first steps into Embedded & Hardware development on the ESP32-S3 microcontroller using C, ESP-IDF, and PlatformIO.
@@ -22,7 +23,7 @@ https://github.com/user-attachments/assets/928f65f8-f99e-4b35-8a66-21a3c2e4ce0a
 
 
   
-![KiCad Schematic](schematic.png)
+<img width="812" height="627" alt="Screenshot 2026-12-21 134724" src="https://github.com/user-attachments/assets/f1878d13-0afc-4145-b277-7b71b141816b" />
 
 
 # ESP32-S3-starter ---Display---
